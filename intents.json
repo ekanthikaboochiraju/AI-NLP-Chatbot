@@ -1,0 +1,92 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening"
+      ],
+      "responses": [
+        "Hello!",
+        "Hi there!",
+        "Greetings!",
+        "Hey! How can I help you?"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Take care"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you later!",
+        "Take care!",
+        "Have a nice day!"
+      ]
+    },
+
+    {
+      "tag": "python",
+      "patterns": [
+        "What is Python?",
+        "Explain Python",
+        "Tell me about Python",
+        "Why use Python?"
+      ],
+      "responses": [
+        "Python is a popular programming language.",
+        "Python is widely used in AI and Machine Learning.",
+        "Python is beginner friendly and powerful."
+      ]
+    },
+
+    {
+      "tag": "ai",
+      "patterns": [
+        "What is AI?",
+        "Explain artificial intelligence",
+        "Define AI",
+        "Tell me about AI"
+      ],
+      "responses": [
+        "AI stands for Artificial Intelligence.",
+        "Artificial Intelligence enables machines to think and learn.",
+        "AI is used in chatbots, robots, and recommendation systems."
+      ]
+    },
+
+    {
+      "tag": "machinelearning",
+      "patterns": [
+        "What is machine learning?",
+        "Explain ML",
+        "Define machine learning"
+      ],
+      "responses": [
+        "Machine Learning allows computers to learn from data.",
+        "ML is a branch of AI that improves automatically through experience."
+      ]
+    },
+
+    {
+      "tag": "creator",
+      "patterns": [
+        "Who created you?",
+        "Who made you?",
+        "Who is your developer?"
+      ],
+      "responses": [
+        "I was created by an AI internship student using Python.",
+        "My developer built me as an NLP chatbot project."
+      ]
+    }
+  ]
+}
